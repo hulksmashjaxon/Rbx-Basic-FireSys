@@ -1,0 +1,6 @@
+std="roblox"
+
+[rules]
+unused_variable = "allow"
+global_usage = "allow"
+parenthese_conditions = "allow"

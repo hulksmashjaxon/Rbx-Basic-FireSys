@@ -1,0 +1,13 @@
+option ClientOutput = "src/shared/Networking/client.luau"
+option ServerOutput = "src/shared/Networking/server.luau"
+
+event NewFire {
+  from: Server,
+  type: Reliable,
+  call: SingleAsync,
+  data: struct {
+    location: vector,
+    time: f64,
+    reason: string
+  }
+}

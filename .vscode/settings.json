@@ -1,0 +1,4 @@
+{
+  "luau-lsp.inlayHints.functionReturnTypes": true,
+  "luau-lsp.inlayHints.parameterTypes": true
+}
